@@ -1,6 +1,6 @@
 # TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso​
 
-​NOME: Thiago Kaua Pestana do AMARAL
+​NOME: Thiago Kaua Pestana do Amaral.
 RA: 10420686
 
 ## Cenário de negócio / Concepção:​
