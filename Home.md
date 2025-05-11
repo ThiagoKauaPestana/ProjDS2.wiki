@@ -1,7 +1,13 @@
-# Bem vindo ao meu projeto de Desenvolvimento de Sistemas 2
+# Seja bem-vindo ao meu projeto da disciplina de Desenvolvimento de Sistemas 2.
 
-NOME: Thiago Kaua Pestana do Amaral
-TIA: 10420686
+* TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso
+* TG2 - Modelagem de negócio e prototipação
+* TG3 - Levantamento e especificação de requisitos
+* TG4 - Modelos de interação com aplicação de padrões GRASP
 
-Universidade Presbiteriana Mackenzie
+NOME: Thiago Kaua Pestana do Amaral  
+TIA: 10420686  
+
+***
+### Universidade Presbiteriana Mackenzie
 
